@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Sekretny Mikołaj{% endblock %}
+
+{% block content %}
+<h2>Sekretny Mikołaj</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form }}
+  <button type="submit">Zaloguj się</button>
+</form>
+{% endblock %}
